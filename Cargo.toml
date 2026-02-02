@@ -1,0 +1,22 @@
+[package]
+name = "random"
+version = "0.1.0"
+edition = "2026"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+image = "0.24"
+rand = "0.8"
+rand_chacha = "0.3"
+blake3 = "1.5"
+getrandom = "0.2"
+base64 = "0.21"
+hex = "0.4"
+wgpu = "0.19"
+pollster = "0.3"
+bytemuck = { version = "1.14", features = ["derive"] }
+rayon = "1.8"
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.11"
+
